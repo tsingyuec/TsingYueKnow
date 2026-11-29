@@ -18,3 +18,9 @@
 - 第2讲 【CUDA调优指南】Occupancy Calculater（比飞鸟贵重的多_HKL） — [BV1WNrHY5EeP](https://www.bilibili.com/video/BV1WNrHY5EeP/)（42:00）
   - 2.1 用 Occupancy Calculator 算清寄存器与 block 大小对占用率的影响 — [p=1](https://www.bilibili.com/video/BV1WNrHY5EeP/?p=1)（16:54）
 - 第3讲 vLLM小课堂（十二）：DSpark，当下最强投机解码详解（vllm_project） — [BV18E3u63EdR](https://www.bilibili.com/video/BV18E3u63EdR/)（1:12:57）
+
+## 视频链接
+
+- 第1讲：https://www.bilibili.com/video/BV1FM9XYoEQ5/
+- 第2讲：https://www.bilibili.com/video/BV1WNrHY5EeP/
+- 第3讲：https://www.bilibili.com/video/BV18E3u63EdR/
