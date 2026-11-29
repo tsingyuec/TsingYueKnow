@@ -15,9 +15,12 @@
   - 1.4 online softmax（重制版） — [p=6](https://www.bilibili.com/video/BV1FM9XYoEQ5/?p=6)（17:38）
   - 1.5 online softmax 与 value 的点积优化 — [p=7](https://www.bilibili.com/video/BV1FM9XYoEQ5/?p=7)（15:37）
   - 1.6 cuda 算子解析 — [p=8](https://www.bilibili.com/video/BV1FM9XYoEQ5/?p=8)（18:00）
+
 - 第2讲 【CUDA调优指南】Occupancy Calculater（比飞鸟贵重的多_HKL） — [BV1WNrHY5EeP](https://www.bilibili.com/video/BV1WNrHY5EeP/)（42:00）
   - 2.1 用 Occupancy Calculator 算清寄存器与 block 大小对占用率的影响 — [p=1](https://www.bilibili.com/video/BV1WNrHY5EeP/?p=1)（16:54）
+
 - 第3讲 vLLM小课堂（十二）：DSpark，当下最强投机解码详解（vllm_project） — [BV18E3u63EdR](https://www.bilibili.com/video/BV18E3u63EdR/)（1:12:57）
+  - 3.1 DSpark 当下最强投机解码详解 — [完整视频](https://www.bilibili.com/video/BV18E3u63EdR/)（1:12:57）
 
 ## 视频链接
 
