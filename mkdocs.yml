@@ -8,9 +8,9 @@ INHERIT: build/nav.yml
 
 site_name: TsingYue's Blog
 site_description: 把 Bilibili / YouTube 视频整理成「图文博客」的合集
-site_url: https://tsingyuec.github.io/video2blog-content/
-repo_url: https://github.com/tsingyuec/video2blog-content
-repo_name: tsingyuec/video2blog-content
+site_url: https://tsingyuec.github.io/TsingYueKnow/
+repo_url: https://github.com/tsingyuec/TsingYueKnow
+repo_name: tsingyuec/TsingYueKnow
 edit_uri: ""
 
 docs_dir: build/docs
